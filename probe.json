@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T15:39:49Z",
+  "generatedAt": "2026-12-22T00:45:02Z",
   "runner": "github-actions",
   "total": 24,
   "probed": 24,
@@ -21,192 +21,192 @@
     "openai": {
       "status": "auth",
       "http": 401,
-      "ms": 145,
+      "ms": 118,
       "keyed": false,
-      "at": "2026-12-21T15:39:45Z",
+      "at": "2026-12-22T00:44:58Z",
       "detail": "Missing bearer [redacted] in header"
     },
     "anthropic": {
       "status": "auth",
       "http": 401,
-      "ms": 143,
+      "ms": 151,
       "keyed": false,
-      "at": "2026-12-21T15:39:45Z",
+      "at": "2026-12-22T00:44:58Z",
       "detail": "x-api-key [redacted] is required"
     },
     "gemini": {
       "status": "forbidden",
       "http": 403,
-      "ms": 92,
+      "ms": 77,
       "keyed": false,
-      "at": "2026-12-21T15:39:45Z",
+      "at": "2026-12-22T00:44:58Z",
       "detail": "Permission denied on the service."
     },
     "deepseek": {
       "status": "auth",
       "http": 401,
-      "ms": 422,
+      "ms": 455,
       "keyed": false,
-      "at": "2026-12-21T15:39:46Z",
-      "detail": "Authentication Fails (governor) (request_id: 13d915b5-936b-4fa9-ba7e-b33f6a8711a4)"
+      "at": "2026-12-22T00:44:59Z",
+      "detail": "Authentication Fails (governor) (request_id: 05092ba4-3f92-492a-aabe-b09af4ef580a)"
     },
     "bailian": {
       "status": "auth",
       "http": 401,
-      "ms": 907,
+      "ms": 807,
       "keyed": false,
-      "at": "2026-12-21T15:39:46Z",
+      "at": "2026-12-22T00:44:59Z",
       "detail": "You didn't provide an API key. You need to provide your API key in an Authorization [redacted] using Bearer [redacted] (i.e. Authorization [redacted] YOUR_KEY)."
     },
     "volc": {
       "status": "auth",
       "http": 401,
-      "ms": 792,
+      "ms": 827,
       "keyed": false,
-      "at": "2026-12-21T15:39:46Z",
-      "detail": "the API key or AK/SK in the request is missing or invalid. request id: 021797867586227b6facf02ebac6f8e2d6055a5df25a9079b4c6f"
+      "at": "2026-12-22T00:44:59Z",
+      "detail": "the API key or AK/SK in the request is missing or invalid. request id: 0217979002995148f5df55c078e9f0cf923961e89d651d118f064"
     },
     "moonshot": {
       "status": "auth",
       "http": 401,
-      "ms": 2002,
+      "ms": 1810,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:00Z",
       "detail": "Incorrect API key provided"
     },
     "zhipu": {
       "status": "auth",
       "http": 401,
-      "ms": 669,
+      "ms": 618,
       "keyed": false,
-      "at": "2026-12-21T15:39:46Z",
+      "at": "2026-12-22T00:44:59Z",
       "detail": "Header中未收到Authorization参数，无法进行身份验证。"
     },
     "minimax": {
       "status": "auth",
       "http": 401,
-      "ms": 972,
+      "ms": 937,
       "keyed": false,
-      "at": "2026-12-21T15:39:46Z",
+      "at": "2026-12-22T00:44:59Z",
       "detail": "login fail: Please carry the API secret key in the 'Authorization' field of the request header (1004)"
     },
     "xai": {
       "status": "auth",
       "http": 401,
-      "ms": 90,
+      "ms": 159,
       "keyed": false,
-      "at": "2026-12-21T15:39:46Z",
+      "at": "2026-12-22T00:44:59Z",
       "detail": "No credentials presented."
     },
     "hunyuan": {
       "status": "auth",
       "http": 401,
-      "ms": 1905,
+      "ms": 2254,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:01Z",
       "detail": "Incorrect API key provided: . You can find your API key at https://console.cloud.tencent.com/hunyuan/start."
     },
     "qianfan": {
       "status": "forbidden",
       "http": 403,
-      "ms": 1358,
+      "ms": 2966,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:02Z",
       "detail": "Access denied."
     },
     "spark": {
       "status": "auth",
       "http": 401,
-      "ms": 848,
+      "ms": 852,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:00Z",
       "detail": "Unauthorized"
     },
     "mistral": {
       "status": "auth",
       "http": 401,
-      "ms": 264,
+      "ms": 211,
       "keyed": false,
-      "at": "2026-12-21T15:39:46Z",
+      "at": "2026-12-22T00:44:59Z",
       "detail": "Missing or unsupported credentials"
     },
     "sensenova": {
       "status": "auth",
       "http": 401,
-      "ms": 1203,
+      "ms": 1059,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:00Z",
       "detail": "Authorization [redacted] Found"
     },
     "longcat": {
       "status": "auth",
       "http": 401,
-      "ms": 961,
+      "ms": 704,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:00Z",
       "detail": "missing_api_key"
     },
     "openrouter": {
       "status": "ok",
       "http": 200,
-      "ms": 57,
+      "ms": 92,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z"
+      "at": "2026-12-22T00:45:00Z"
     },
     "groq": {
       "status": "auth",
       "http": 401,
-      "ms": 128,
+      "ms": 141,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:00Z",
       "detail": "Invalid API Key"
     },
     "siliconflow": {
       "status": "auth",
       "http": 401,
-      "ms": 1117,
+      "ms": 723,
       "keyed": false,
-      "at": "2026-12-21T15:39:48Z",
+      "at": "2026-12-22T00:45:01Z",
       "detail": "Token is invalid."
     },
     "github-models": {
       "status": "badbody",
       "http": 200,
-      "ms": 171,
+      "ms": 196,
       "keyed": true,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:00Z",
       "detail": "2xx 但不是 API 响应（text/plain，4 字节）：OK"
     },
     "together": {
       "status": "auth",
       "http": 401,
-      "ms": 392,
+      "ms": 163,
       "keyed": false,
-      "at": "2026-12-21T15:39:48Z",
+      "at": "2026-12-22T00:45:00Z",
       "detail": "Missing API key"
     },
     "cerebras": {
       "status": "auth",
       "http": 403,
-      "ms": 237,
+      "ms": 232,
       "keyed": false,
-      "at": "2026-12-21T15:39:47Z",
+      "at": "2026-12-22T00:45:01Z",
       "detail": "Not authenticated"
     },
     "modelscope": {
       "status": "ok",
       "http": 200,
-      "ms": 1247,
+      "ms": 958,
       "keyed": false,
-      "at": "2026-12-21T15:39:49Z",
+      "at": "2026-12-22T00:45:01Z",
       "models": 43
     },
     "amd-radeon": {
       "status": "auth",
       "http": 401,
-      "ms": 1202,
+      "ms": 932,
       "keyed": false,
-      "at": "2026-12-21T15:39:49Z",
+      "at": "2026-12-22T00:45:01Z",
       "detail": "Login required"
     }
   }
