@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-12-29T07:18:56Z",
+  "fetchedAt": "2026-12-29T20:05:10Z",
   "runner": "github-actions",
   "note": "只复核来源公开的时间戳，不解析额度内容；抓不到时 status=unreachable 并沿用基线。",
   "sources": [
     {
       "id": "freetoken",
       "name": "FreeToken",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-29",
       "axis": "额度口径",
       "url": "https://github.com/AIPMAndy/FreeToken/blob/main/data/providers.json",
       "status": "ok",
