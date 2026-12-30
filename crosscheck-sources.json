@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-12-29T20:05:10Z",
+  "fetchedAt": "2026-12-30T06:43:12Z",
   "runner": "github-actions",
   "note": "只复核来源公开的时间戳，不解析额度内容；抓不到时 status=unreachable 并沿用基线。",
   "sources": [
@@ -16,11 +16,11 @@
     {
       "id": "intel",
       "name": "free-llm-intel",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "axis": "额度口径",
       "url": "https://github.com/rockbenben/free-llm-intel",
       "status": "ok",
-      "note": "README 巡检时间戳 2026-12-29 06:15:20（原文未标时区，按日期粒度记）"
+      "note": "README 巡检时间戳 2026-12-30 06:16:54（原文未标时区，按日期粒度记）"
     },
     {
       "id": "relays",
